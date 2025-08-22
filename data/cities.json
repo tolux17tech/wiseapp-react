@@ -35,6 +35,91 @@
         "lng": 13.376933665713324
       },
       "id": 98443197
+    },
+    {
+      "cityName": "Paris",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2027-05-20T12:30:45.214Z",
+      "notes": "Loved the Eiffel Tower!",
+      "position": {
+        "lat": 48.856614,
+        "lng": 2.3522219
+      },
+      "id": 52489123
+    },
+    {
+      "cityName": "Tokyo",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2027-09-10T18:15:22.567Z",
+      "notes": "Vibrant and futuristic",
+      "position": {
+        "lat": 35.6761919,
+        "lng": 139.6503106
+      },
+      "id": 68720491
+    },
+    {
+      "cityName": "Cape Town",
+      "country": "South Africa",
+      "emoji": "🇿🇦",
+      "date": "2027-01-25T14:10:33.789Z",
+      "notes": "Stunning views from Table Mountain",
+      "position": {
+        "lat": -33.9248685,
+        "lng": 18.4240553
+      },
+      "id": 30567214
+    },
+    {
+      "cityName": "Rio de Janeiro",
+      "country": "Brazil",
+      "emoji": "🇧🇷",
+      "date": "2027-03-08T20:45:12.345Z",
+      "notes": "",
+      "position": {
+        "lat": -22.9068467,
+        "lng": -43.1728965
+      },
+      "id": 89213456
+    },
+    {
+      "cityName": "Sydney",
+      "country": "Australia",
+      "emoji": "🇦🇺",
+      "date": "2027-06-30T10:05:27.901Z",
+      "notes": "Opera House is a must-see!",
+      "position": {
+        "lat": -33.8688197,
+        "lng": 151.2092955
+      },
+      "id": 45123098
+    },
+    {
+      "cityName": "Rome",
+      "country": "Italy",
+      "emoji": "🇮🇹",
+      "date": "2027-11-15T16:20:19.432Z",
+      "notes": "Colosseum was breathtaking",
+      "position": {
+        "lat": 41.9027835,
+        "lng": 12.4963655
+      },
+      "id": 76340912
+    },
+    {
+      "cityName": "Vancouver",
+      "country": "Canada",
+      "emoji": "🇨🇦",
+      "date": "2027-04-05T09:35:50.678Z",
+      "notes": "",
+      "position": {
+        "lat": 49.2827291,
+        "lng": -123.1207375
+      },
+      "id": 12890437
     }
   ]
 }
+
